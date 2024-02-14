@@ -5,6 +5,7 @@ public class CampaignDetailModel
     public string Id { get; set; }
     public string VoucherId { get; set; }
     public string VoucherName { get; set; }
+    public string VoucherImage { get; set; }
     public string CampaignId { get; set; }
     public string CampaignName { get; set; }
     public decimal? Price { get; set; }
