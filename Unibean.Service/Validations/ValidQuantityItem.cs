@@ -25,6 +25,7 @@ public class ValidQuantityItem : ValidationAttribute
                     if (voucher.VoucherItems.Where(
                         i => (bool)i.State && (bool)i.Status 
                         && !(bool)i.IsLocked && !(bool)i.IsBought 
+                        && (create.FromIndex.Equals(0) || i.Index >= create.FromIndex)
                         && !(bool)i.IsUsed && i.CampaignDetailId.IsNullOrEmpty()).Count() >= quantity)
                     {
                         return ValidationResult.Success;
