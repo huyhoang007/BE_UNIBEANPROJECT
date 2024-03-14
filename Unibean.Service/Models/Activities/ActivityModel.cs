@@ -1,4 +1,4 @@
-﻿namespace Unibean.Service.Models.Activity;
+﻿namespace Unibean.Service.Models.Activities;
 
 public class ActivityModel
 {
@@ -7,6 +7,10 @@ public class ActivityModel
     public string StoreName { get; set; }
     public string StudentId { get; set; }
     public string StudentName { get; set; }
+    public decimal Amount { get; set; }
+    public int WalletTypeId { get; set; }
+    public string WalletType { get; set; }
+    public string WalletTypeName { get; set; }
     public int TypeId{ get; set; }
     public string Type{ get; set; }
     public string TypeName{ get; set; }
