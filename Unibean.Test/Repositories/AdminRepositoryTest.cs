@@ -24,7 +24,7 @@ public class AdminRepositoryTest
                 {
                     Id = i.ToString(),
                     AccountId = i.ToString(),
-                    FullName = "fullname" + i,
+                    FullName = "fullName" + i,
                     DateCreated = DateTime.Now,
                     DateUpdated = DateTime.Now,
                     State = true,
@@ -115,7 +115,7 @@ public class AdminRepositoryTest
     {
         // Arrange
         string id = "1";
-        string fullname = "fullname";
+        string fullname = "fullName";
         var dbContext = await UnibeanDBContext();
         var repository = new AdminRepository(dbContext);
 
