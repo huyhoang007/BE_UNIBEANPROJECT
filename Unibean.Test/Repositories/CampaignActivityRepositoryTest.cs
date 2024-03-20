@@ -21,7 +21,7 @@ public class CampaignActivityRepositoryTest
             for (int i = 1; i <= 10; i++)
             {
                 Random random = new();
-                CampaignState randomState = 
+                CampaignState randomState =
                     (CampaignState)values.GetValue(random.Next(values.Length));
                 databaseContext.CampaignActivities.Add(
                 new CampaignActivity()
